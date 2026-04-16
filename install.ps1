@@ -1,5 +1,5 @@
 # 1. Definir rutas
-$urlZip = "AQUI_PONDREMOS_LA_URL_DE_TU_ZIP"
+$urlZip = "https://github.com/DavidCredP/RecolectorIT/releases/download/v1.0.0/Worker.zip"
 $carpetaDestino = "C:\Program Files\ITRecolector"
 $rutaZipLocal = "$env:TEMP\WorkerRecolector.zip"
 
